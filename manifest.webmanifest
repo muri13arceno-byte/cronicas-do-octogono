@@ -1,0 +1,17 @@
+{
+  "name": "Crônicas do Octógono",
+  "short_name": "Octógono",
+  "description": "RPG de texto de um lutador brasileiro em Los Angeles, narrado por IA.",
+  "lang": "pt-BR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0e0d0d",
+  "theme_color": "#0e0d0d",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
